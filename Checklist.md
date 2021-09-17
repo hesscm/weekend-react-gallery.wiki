@@ -1,8 +1,8 @@
 ### Checklist
 
 ## Base Mode
-- [ ] database(or array) object need properties: id, title, description, path
-- [ ] install nodemon
+- [x] database(or array) object need properties: id, title, description, path, likes
+- [x] install nodemon
 - [ ] display each of the images in a div using a component called 'GalleryList'
    - [ ] images should be the same size
 - [ ] 'GalleryItem' component that allows changes to be made to a specific picture
