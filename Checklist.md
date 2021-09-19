@@ -18,5 +18,13 @@
 
 ## Stretch Goals
 
+- [x] create a database and adjust routing
+- [x] add a form component
+   - [x] server side post, client side post
+- [ ] delete button in galleryPicture
+   - [ ] server side delete, client side delete
+- [ ] material UI
+- [ ] uppy for image upload
+
 
 
